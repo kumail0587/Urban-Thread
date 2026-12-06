@@ -19,23 +19,11 @@ Review/
 
 
 ├── index.html
-
-
 ├── products.html
-
-
 ├── contact.html
-
-
 ├── css/
-
-
 │   └── style.css
-
-
 ├── images/
-
-
 └── README.md
 
 ```
